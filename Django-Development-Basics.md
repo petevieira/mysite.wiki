@@ -31,7 +31,7 @@ class HomePageView(TemplateView):
     return render(request, 'index.html', context=None)
 ```
 
-**6. create templates folder in newapp.**
+**6. create templates folder in newapp:**
 ```bash
 mkdir project/newapp/templates
 
@@ -53,3 +53,7 @@ touch project/newapp/templates/index.html
   </body>
 </html>
 ```
+
+**8. create data models and set up the admin site:**
+
+**9. now create the user views:**
