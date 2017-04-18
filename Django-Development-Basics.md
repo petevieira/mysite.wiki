@@ -70,7 +70,12 @@ class Film(MediaBase):
 ```
 
 **9. Make migration:**
-```python
+```bash
 python manage.py makemigrations
 python manage.py migrate
+```
+
+**10. Edit Database on Admin site:**
+```html
+http://127.0.0.1:8000/admin
 ```
