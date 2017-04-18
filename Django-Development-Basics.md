@@ -55,5 +55,22 @@ touch project/newapp/templates/index.html
 ```
 
 **8. create data models and set up the admin site:**
+```python
+class MediaBase(models.Model):
+  name = models.CharField(max_length=50, default="default name")
 
-**9. now create the user views:**
+  def __str__(self):
+    return self.name
+
+  class Meta:
+        abstract=True # Set this model as Abstract
+
+class Film(MediaBase):
+  dubbed_languages = models.CharField(max_length=50)
+```
+
+**10. Make migration:**
+```python
+python manage.py makemigrations
+python manage.py migrate
+```
