@@ -69,7 +69,7 @@ class Film(MediaBase):
   dubbed_languages = models.CharField(max_length=50)
 ```
 
-**10. Make migration:**
+**9. Make migration:**
 ```python
 python manage.py makemigrations
 python manage.py migrate
