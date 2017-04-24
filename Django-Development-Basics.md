@@ -74,8 +74,16 @@ class Film(MediaBase):
 python manage.py makemigrations
 python manage.py migrate
 ```
+**10. Register Models on admin site:**
+In NewApp/admin.py register models
+```python
+from .models import *
 
-**10. Edit Database on Admin site:**
+admin.site.register(Film)
+admin.site.register(TvShow)
+```
+
+**11. Edit Database on Admin site:**
 ```html
 http://127.0.0.1:8000/admin
 ```
